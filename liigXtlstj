@@ -1,0 +1,16 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+random.shuffle(colors)
+
+for color in colors:
+    if color == 'red':
+        print('Roses are red')
+    elif color == 'blue':
+        print('The sky is blue')
+    elif color == 'green':
+        print('Grass is green')
+    elif color == 'yellow':
+        print('The sun is yellow')
+    else:
+        print('I like ' + color + ' color')
